@@ -1,0 +1,14 @@
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\bin\Debug\Mouse.exe.config
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\bin\Debug\Mouse.exe
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\bin\Debug\Mouse.pdb
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.csproj.AssemblyReference.cache
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\MainWindow.baml
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\MainWindow.g.cs
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\App.g.cs
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse_MarkupCompile.cache
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.g.resources
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.Properties.Resources.resources
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.csproj.GenerateResource.cache
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.csproj.CoreCompileInputs.cache
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.exe
+C:\Users\Mhkes\Desktop\Practice\mouse\Mouse\Mouse\obj\Debug\Mouse.pdb
